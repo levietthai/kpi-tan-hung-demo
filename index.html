@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI–KPI Tân Hưng · Bản demo</title><link rel="stylesheet" href="style.css"><script src="core.js" defer></script><script src="app.js" defer></script></head>
+<body><a class="skip" href="#main">Đến nội dung</a>
+<div class="shell">
+<aside class="side"><div class="brand"><div class="mark">TH</div><div><strong>Điều hành số</strong><small>TÂN HƯNG · DEMO</small></div></div>
+<nav aria-label="Mục chính">
+<button type="button" data-view="dashboard" aria-current="page">▦ &nbsp; Tổng quan</button>
+<button type="button" data-view="tasks">☷ &nbsp; Công việc</button>
+<button type="button" data-view="evidence">◇ &nbsp; Minh chứng KPI</button>
+<button type="button" data-view="knowledge">⌕ &nbsp; Tra cứu tài liệu</button>
+</nav><div class="note"><strong>Môi trường mô phỏng</strong><small>Không nhập hồ sơ thật hoặc thông tin cá nhân.</small></div></aside>
+<main id="main" tabindex="-1">
+<header class="mast"><p class="tag">KHÔNG GIAN LÀM VIỆC</p><p class="today" id="today"></p></header>
+<div id="app"></div><div id="toast" role="status" aria-live="polite"></div>
+</main></div>
+<dialog id="task-dialog" aria-labelledby="task-dialog-title"><form id="task-form"><h2 id="task-dialog-title">Thêm công việc</h2><input type="hidden" name="id">
+<label>Tiêu đề<input name="title" required maxlength="120" placeholder="Ví dụ: Rà soát báo cáo tháng"></label>
+<div class="form-row"><label>Người hoặc nhóm phụ trách<input name="owner" required maxlength="64" placeholder="Ví dụ: Nhóm tổng hợp"></label><label>Hạn xử lý<input type="date" name="due"></label></div>
+<label>Trạng thái<select name="status"></select></label>
+<label>Mô tả kết quả cần nộp<textarea name="description" rows="3" maxlength="500"></textarea></label>
+<div class="dialog-actions"><button class="btn secondary" value="cancel" type="button" data-close>Đóng</button><button class="btn" type="submit">Lưu công việc</button></div></form></dialog>
+<dialog id="ev-dialog" aria-labelledby="ev-dialog-title"><form id="ev-form"><h2 id="ev-dialog-title">Ghi minh chứng</h2>
+<label>Công việc<select name="taskId" required></select></label>
+<label>Nội dung đã thực hiện<textarea name="note" required rows="4" maxlength="800" placeholder="Ví dụ: Đã đối chiếu số liệu và gửi dự thảo để rà soát."></textarea></label>
+<label>Nguồn đối chiếu (không bắt buộc)<input name="source" maxlength="180" placeholder="Tên tài liệu hoặc liên kết tham khảo"></label>
+<div class="dialog-actions"><button class="btn secondary" type="button" data-close>Đóng</button><button class="btn" type="submit">Lưu minh chứng</button></div></form></dialog>
+<noscript>Cần bật JavaScript để sử dụng bản demo.</noscript>
+</body></html>
